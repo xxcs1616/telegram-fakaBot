@@ -1,5 +1,5 @@
 # telegram-fakaBot
-## telegram 卖号机器人 24小时自动发货机器人 支持定制
+## telegram 卖号 号铺 发卡 机器人 24小时自动发货机器人 支持定制
 ### 基于python-telegram-bot + MySQL + redis 构建
 #### 使用webhook更适合长时间部署
 ![后台/启动.客服.频道设置](img/img1.jpg)
